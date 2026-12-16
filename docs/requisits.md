@@ -65,6 +65,44 @@ M'ha sorprès que sigui tan fàcil crear i publicar un article a Conduit. També
 
 ## 2. Històries d'usuari
 
+## 2. Històries d'usuari
+
+### VISITANT
+
+| Acció | Història d'usuari |
+| --- | --- |
+| He entrat a la pàgina principal de Conduit sense tenir un compte i he pogut veure els articles publicats a l'apartat Global Feed. | Com a visitant, vull veure el llistat d'articles publicats per trobar contingut que em pugui interessar. |
+| He fet clic sobre el títol d'un article i he pogut llegir tot el seu contingut sense estar registrada. | Com a visitant, vull llegir articles per poder informar-me sobre diferents temes sense necessitat de crear un compte. |
+| He vist que al menú superior apareix l'opció Sign up per crear un compte. | Com a visitant, vull crear un compte per poder participar en l'aplicació. |
+| He vist que al menú superior apareix l'opció Sign in per iniciar sessió. | Com a visitant, vull iniciar sessió per accedir a les funcionalitats dels usuaris registrats. |
+| He intentat marcar un article com a favorit fent clic sobre el cor, però l'aplicació m'ha redirigit a la pàgina de Sign in. | Com a visitant, vull que se m'indiqui que he d'iniciar sessió per entendre per què no puc marcar un article com a favorit. |
+| He intentat seguir un autor fent clic sobre el botó Follow, però l'aplicació m'ha demanat que iniciï sessió. | Com a visitant, vull que se m'informi que necessito tenir un compte per saber per què no puc seguir un autor. |
+| He baixat fins a la part inferior d'un article per escriure un comentari, però m'ha aparegut un missatge que m'indica que he de fer Sign in o Sign up. | Com a visitant, vull saber que he d'iniciar sessió per poder comentar un article quan vulgui compartir la meva opinió. |
+
+### USUARI REGISTRAT
+
+| Acció | Història d'usuari |
+| --- | --- |
+| He pogut iniciar i tancar sessió del meu compte. | Com a usuari registrat, vull tancar sessió per evitar que altres persones accedeixin al meu compte. |
+| He entrat a l'apartat Settings i he pogut modificar les dades del meu perfil. | Com a usuari registrat, vull editar el meu perfil per mantenir les meves dades actualitzades. |
+| He fet clic sobre la icona del cor per marcar un article com a favorit. | Com a usuari registrat, vull marcar un article com a favorit per guardar els articles que m'agraden. |
+| Durant l'exploració del perfil de visitant hem comprovat que es pot accedir al perfil d'un autor fent clic sobre el seu nom. | Com a usuari registrat, vull consultar els perfils d'altres usuaris per conèixer els autors i les seves publicacions. |
+| He escrit i publicat un comentari en un article d'un altre usuari. | Com a usuari registrat, vull publicar un comentari per compartir la meva opinió sobre un article. |
+| He fet clic al botó Follow per seguir un autor. | Com a usuari registrat, vull seguir altres autors per estar al dia de les seves publicacions. |
+| He pogut seguir altres autors. Em falta comprovar si les seves publicacions apareixen a l'apartat Your Feed. | Com a usuari registrat, vull consultar el meu feed personal per trobar fàcilment les publicacions dels autors que segueixo. |
+| A la pàgina principal he vist les etiquetes més populars. Em falta comprovar el filtratge. | Com a usuari registrat, vull filtrar els articles per etiqueta per trobar contingut sobre temes que m'interessen. |
+
+### AUTOR
+
+| Acció | Història d'usuari |
+| --- | --- |
+| He entrat a Conduit amb el meu compte i he fet clic a **New Article** per crear un article nou. He escrit un títol, una descripció i un text. | Com a autor, vull crear un article per compartir informació amb altres usuaris. |
+| He entrat al meu article i he fet clic a **Edit Article** per modificar-lo. He canviat el text i he guardat els canvis correctament. | Com a autor, vull editar els meus articles per corregir errors o actualitzar la informació. |
+| He escrit un comentari al meu article i després he fet clic a la icona de la paperera per eliminar-lo. | Com a autor, vull eliminar els meus comentaris per retirar els que ja no vull mantenir. |
+| He entrat al meu article i he fet clic a **Delete Article** per eliminar-lo. Després he comprovat que l'article havia desaparegut. | Com a autor, vull eliminar els meus articles per retirar contingut que ja no vull compartir. |
+| He intentat eliminar un comentari d'un altre usuari, però no apareixia la icona de la paperera. | Com a autor, vull que només el propietari d'un comentari pugui eliminar-lo per respectar els permisos de cada usuari. |
+
+
 ## 3. Criteris d'acceptació
 
 ## 4. Prioritats
