@@ -65,8 +65,6 @@ M'ha sorprès que sigui tan fàcil crear i publicar un article a Conduit. També
 
 ## 2. Històries d'usuari
 
-## 2. Històries d'usuari
-
 ### VISITANT
 
 | Acció | Història d'usuari |
@@ -104,6 +102,7 @@ M'ha sorprès que sigui tan fàcil crear i publicar un article a Conduit. També
 
 
 ## 3. Criteris d'acceptació
+
 
 ## 4. Prioritats
 
